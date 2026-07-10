@@ -1,0 +1,187 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'League Spartan', sans-serif;
+  font-size: 15px;
+  background-color: hsl(0, 0%, 100%);
+  background-image: url('images/bg-pattern-top-mobile.svg'), url('images/bg-pattern-bottom-mobile.svg');
+  background-repeat: no-repeat, no-repeat;
+  background-position: top left, bottom right;
+  min-height: 100vh;
+  padding: 80px 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  max-width: 1110px;
+  width: 100%;
+}
+
+/* Top Section Layout */
+.top-section {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  margin-bottom: 50px;
+}
+
+.text-content {
+  text-align: center;
+}
+
+.text-content h1 {
+  color: hsl(300, 43%, 22%);
+  font-size: 40px;
+  line-height: 1;
+  margin-bottom: 20px;
+  font-weight: 700;
+}
+
+.text-content .sub-text {
+  color: hsl(303, 10%, 53%);
+  line-height: 1.5;
+  font-weight: 500;
+}
+
+/* Ratings Boxes */
+.ratings-container {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.rating-box {
+  background-color: hsl(300, 24%, 96%);
+  padding: 16px;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.stars {
+  display: flex;
+  gap: 8px;
+}
+
+.rating-box p {
+  color: hsl(300, 43%, 22%);
+  font-weight: 700;
+}
+
+/* Review Cards Section */
+.reviews-container {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.card {
+  background-color: hsl(300, 43%, 22%);
+  padding: 40px;
+  border-radius: 8px;
+}
+
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+.user-img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+
+.user-info h2 {
+  color: hsl(0, 0%, 100%);
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.user-info .status {
+  color: hsl(333, 80%, 67%);
+  font-size: 14px;
+  display: block;
+  margin-top: 4px;
+}
+
+.review-text {
+  color: hsl(300, 24%, 96%);
+  line-height: 1.6;
+  font-weight: 400;
+}
+
+.attribution { 
+  font-size: 11px; 
+  text-align: center; 
+  margin-top: 40px;
+  color: hsl(300, 43%, 22%);
+}
+.attribution a { color: hsl(228, 45%, 44%); }
+
+/* Desktop Styles (Screen width 992px and up) */
+@media (min-width: 992px) {
+  body {
+    background-image: url('images/bg-pattern-top-desktop.svg'), url('images/bg-pattern-bottom-desktop.svg');
+    padding: 0;
+  }
+
+  .top-section {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 70px;
+  }
+
+  .text-content {
+    text-align: left;
+    max-width: 450px;
+  }
+
+  .text-content h1 {
+    font-size: 56px;
+  }
+
+  .ratings-container {
+    width: 540px;
+  }
+
+  .rating-box {
+    flex-direction: row;
+    padding: 20px 32px;
+    gap: 32px;
+    width: 440px;
+  }
+
+  /* Step effect for ratings */
+  .box-1 { align-self: flex-start; }
+  .box-2 { align-self: center; }
+  .box-3 { align-self: flex-end; }
+
+  /* Step effect for review cards */
+  .reviews-container {
+    flex-direction: row;
+    gap: 30px;
+    height: 266px;
+  }
+
+  .card {
+    flex: 1;
+    height: 234px;
+  }
+
+  .card-1 { align-self: flex-start; }
+  .card-2 { align-self: center; }
+  .card-3 { align-self: flex-end; }
+}
